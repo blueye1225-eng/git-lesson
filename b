@@ -1,0 +1,1 @@
+git push -u 원격저장소주소 main
