@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>페이지 제목 | 사이트 이름</title>
+    <meta name="description" content="검색 결과에 노출될 한두 문장 설명. 120자 안쪽으로 페이지의 핵심 내용을 적습니다.">
+    <meta name="keywords" content="핵심 키워드, 관련 키워드, 브랜드명">
+    <meta name="author" content="사이트 이름">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#111827">
+
+    <link rel="canonical" href="https://example.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="사이트 이름">
+    <meta property="og:title" content="페이지 제목 | 사이트 이름">
+    <meta property="og:description" content="검색 결과에 노출될 한두 문장 설명. 120자 안쪽으로 페이지의 핵심 내용을 적습니다.">
+    <meta property="og:url" content="https://example.com/">
+    <meta property="og:image" content="https://example.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="공유 시 보이는 대표 이미지 설명">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="페이지 제목 | 사이트 이름">
+    <meta name="twitter:description" content="검색 결과에 노출될 한두 문장 설명. 120자 안쪽으로 페이지의 핵심 내용을 적습니다.">
+    <meta name="twitter:image" content="https://example.com/og-image.png">
+    <meta name="twitter:image:alt" content="공유 시 보이는 대표 이미지 설명">
+    
+    <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+    <header>
+        <a class="header_logo" href="/">
+            <span class="logo-mark" aria-hidden="true"><img src="img/logo.png" alt="CAU Logo"></span>
+        </a>
+
+        <nav class="header_menu" aria-label="주요 메뉴">
+            <ul>
+                <li><a href="#intro" aria-current="page">대학소개</a></li>
+                <li><a href="#service">입학</a></li>
+                <li><a href="#news">교육</a></li>
+                <li><a href="#data">연구산학</a></li>
+                <li><a href="#community">대학생활</a></li>
+                <li><a href="#support">CAU NEWS TODAY</a></li>
+            </ul>
+        </nav>
+
+        <div class="header_auto">
+                <button class="util" type="button">
+                    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                        <circle cx="7" cy="7" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M10.2 10.2 13.5 13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    통합검색
+                </button>
+                <button class="util" type="button" aria-haspopup="listbox" aria-expanded="false">
+                    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                        <circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M2 8h12M8 2c1.8 1.8 2.7 3.8 2.7 6S9.8 12.2 8 14C6.2 12.2 5.3 10.2 5.3 8S6.2 3.8 8 2z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                    </svg>
+                    KO
+                </button>
+                <a class="util" href="#sitemap">
+                    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                        <rect x="1.5" y="1.5" width="5" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                        <rect x="9.5" y="1.5" width="5" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                        <rect x="1.5" y="10.5" width="5" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                        <rect x="9.5" y="10.5" width="5" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                    </svg>
+                    사이트맵
+                </a>
+        </div>
+    </header>
+
+    <div class="bg-top" aria-hidden="true"></div>
+
+  <div class="page-wrap">
+    <main class="login-container">
+      <!-- 1. 상단 로고 영역 -->
+      <header class="brand-header">
+        <h1 class="brand-logo">LOGO</h1>
+        <p class="brand-desc">생활 속의 편리함 케어 솔루션</p>
+      </header>
+
+      <!-- 2. 중앙 흰색 로그인 카드 -->
+      <section class="login-card" aria-labelledby="service-title">
+        <h2 id="service-title" class="service-title">
+          <strong>TCMS</strong><span>2.0</span>
+        </h2>
+
+        <form class="login-form" action="#" method="post">
+          <div class="input-group">
+            <label for="user-id" class="sr-only">아이디</label>
+            <input type="text" id="user-id" name="userId" placeholder="아이디를 입력하세요" required>
+          </div>
+
+          <div class="input-group">
+            <label for="user-pw" class="sr-only">비밀번호</label>
+            <input type="password" id="user-pw" name="userPw" placeholder="비밀번호를 입력하세요" required>
+          </div>
+
+          <div class="form-option">
+            <label class="checkbox-label">
+              <input type="checkbox" id="save-id" name="saveId">
+              <span>아이디 저장</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-login">로그인</button>
+        </form>
+
+        <div class="account-links">
+          <a href="#">비밀번호 변경</a>
+          <span class="divider" aria-hidden="true">|</span>
+          <a href="#">비밀번호 초기화</a>
+        </div>
+      </section>
+
+      <!-- 3. 카드 하단 유틸리티 영역 -->
+      <div class="util-bar">
+        <div class="util-buttons">
+          <button type="button" class="btn-util">초기설치파일</button>
+          <button type="button" class="btn-util">인터넷옵션/호환성보호기를 자동설정</button>
+        </div>
+        <a href="#" class="privacy-link">개인정보처리방침</a>
+      </div>
+    </main>
+
+    <!-- 4. 최하단 푸터 -->
+    <footer class="page-footer">
+      <p>Copyright (C) 2019 LG Electronics. All Right Reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
