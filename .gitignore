@@ -21,15 +21,18 @@ Thumbs.db
 *.log
 
 #파일명 작성
-main.html, layout.css
+main.html
+layout.css
 
 #폴더명 뒤에 슬래시 작성(/)
-node_modules/,
-dist/,
+node_modules/
+dist/
 .vscode/
 
 #특정확장자 모두 제외
-*.html, *.tmp, *.css
+*.html 
+*.tmp
+*.css
 
 #특정경로의 파일만 제외
 TODO/main.txt
